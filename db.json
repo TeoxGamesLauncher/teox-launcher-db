@@ -14,13 +14,13 @@
   "games": [
     {
       "title": "dgdgfd",
-      "path": "C:/Users/mateo/Desktop/Fears to fathome.exe",
-      "version": "dgdfgdfgd",
+      "path": "C:/Users/mateo/Desktop/Limbo.exe",
+      "version": "2.0",
       "category": "game",
       "publisher": "TeoxGames",
       "created_at": "39fe0a64",
-      "size_bytes": 303104,
-      "revision": "dgdfgdfgd#8689b4",
+      "size_bytes": 244224,
+      "revision": "2.0#4ec825",
       "id": "d883837c29a3"
     },
     {

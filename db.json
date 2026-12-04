@@ -6,6 +6,9 @@
     "Vexxio": {
       "password_hash": "a82af4f86adf1b8643204ac0c4d180195d0d448ecaa26ce8b0172aec6b788bf6",
       "can_add_games": true
+    },
+    "dfh": {
+      "password_hash": "0557da73fb444cd64425fcf9706c83dac610419e5a8cbd86934af9f453911052"
     }
   },
   "games": {

@@ -13,17 +13,6 @@
   },
   "games": [
     {
-      "title": "dgdgfd",
-      "path": "C:/Users/mateo/Desktop/Limbo.exe",
-      "version": "2.0",
-      "category": "game",
-      "publisher": "TeoxGames",
-      "created_at": "39fe0a64",
-      "size_bytes": 244224,
-      "revision": "2.0#4ec825",
-      "id": "d883837c29a3"
-    },
-    {
       "title": "VexLauncher",
       "path": "C:/Users/mateo/Desktop/VexLauncher/VexLauncher_v3.exe",
       "version": "v3",

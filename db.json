@@ -1,4 +1,8 @@
 {
-  "users": {},
+  "users": {
+    "TeoxGames": {
+      "password_hash": "a82af4f86adf1b8643204ac0c4d180195d0d448ecaa26ce8b0172aec6b788bf6"
+    }
+  },
   "games": {}
 }
